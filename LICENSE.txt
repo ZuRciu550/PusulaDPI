@@ -1,0 +1,17 @@
+PusulaDPI kullanım koşulları
+
+Telif hakkı © 2026 VelocityHUB. Tüm hakları saklıdır.
+
+1. PusulaDPI'yi ücretsiz indirip kullanabilirsiniz.
+
+2. Yazılı izin almadan programı değiştiremez, kaynak koduna dönüştüremez ve
+   değiştirilmiş halini dağıtamazsınız.
+
+3. Program "olduğu gibi" sunulur, hiçbir garanti verilmez. Yazarı, kullanımından
+   doğan zararlardan yürürlükteki yasaların izin verdiği ölçüde sorumlu değildir.
+
+4. Üçüncü taraf bileşenler kendi lisanslarına tabidir; metinleri
+   UCUNCU-TARAF-LISANSLARI.txt dosyasındadır. Yukarıdaki koşullar o lisansların
+   tanıdığı hakları kısıtlamaz. Özellikle, LGPL gereği WinDivert'i değiştirip
+   PusulaDPI ile kullanabilir ve bu değişiklikteki hataları ayıklamak için
+   tersine mühendislik yapabilirsiniz.
